@@ -1,0 +1,84 @@
+{
+  "code_git_sha": "01ff62c9c3a10764b90c51f32a511fbd6ec2c33f",
+  "fetches": {
+    "history": [
+      {
+        "fetched_at": "2026-12-25T13:48:34.220477+00:00",
+        "n_bytes": 69455,
+        "sha256": "c2667b44b0815582f2042ae3518be5c4478dad8988f3263c8811510f556b5872",
+        "status": 200,
+        "url": "https://api.carbonintensity.org.uk/intensity/2026-09-30T12:48Z/2026-10-13T12:48Z"
+      },
+      {
+        "fetched_at": "2026-12-25T13:48:35.749267+00:00",
+        "n_bytes": 69313,
+        "sha256": "be8e569e45b34f62ec7dc267dabd18b2fcff0515d951cf0a941ab4f907c65b7e",
+        "status": 200,
+        "url": "https://api.carbonintensity.org.uk/intensity/2026-10-13T12:48Z/2026-10-26T12:48Z"
+      },
+      {
+        "fetched_at": "2026-12-25T13:48:37.236486+00:00",
+        "n_bytes": 70348,
+        "sha256": "90220d71a38946dc39f09dc318064c11285c75f5069f3c8eead3e207591461c3",
+        "status": 200,
+        "url": "https://api.carbonintensity.org.uk/intensity/2026-10-26T12:48Z/2026-11-08T12:48Z"
+      },
+      {
+        "fetched_at": "2026-12-25T13:48:38.734409+00:00",
+        "n_bytes": 70676,
+        "sha256": "6bfe799dc62d1a812ce32631fd48dd13db3d3906abf2f1a9d51bcd22462003a6",
+        "status": 200,
+        "url": "https://api.carbonintensity.org.uk/intensity/2026-11-08T12:48Z/2026-11-21T12:48Z"
+      },
+      {
+        "fetched_at": "2026-12-25T13:48:40.180378+00:00",
+        "n_bytes": 70763,
+        "sha256": "cf74efeb183c1d796d8d7f601cca68e1c7b2590c7203e98137012dc31c2243ce",
+        "status": 200,
+        "url": "https://api.carbonintensity.org.uk/intensity/2026-11-21T12:48Z/2026-12-04T12:48Z"
+      },
+      {
+        "fetched_at": "2026-12-25T13:48:41.632121+00:00",
+        "n_bytes": 70477,
+        "sha256": "55512055d8cf312b6d4f4a95983abf7d91a41caff1415babf0b56ced6c7ff527",
+        "status": 200,
+        "url": "https://api.carbonintensity.org.uk/intensity/2026-12-04T12:48Z/2026-12-17T12:48Z"
+      },
+      {
+        "fetched_at": "2026-12-25T13:48:42.468894+00:00",
+        "n_bytes": 29392,
+        "sha256": "701a28928425e362f076808be01879d7c3166bd2f53bf873207900ece2d54635",
+        "status": 200,
+        "url": "https://api.carbonintensity.org.uk/intensity/2026-12-17T12:48Z/2026-12-25T12:48Z"
+      }
+    ],
+    "neso_fw48h": {
+      "fetched_at": "2026-12-25T13:48:32.763853+00:00",
+      "n_bytes": 10680,
+      "sha256": "4eb519835c31f1ea6280f65ffc8112d1bf1c02bdba95ab0c8668f9459216c395",
+      "status": 200,
+      "url": "https://api.carbonintensity.org.uk/intensity/2026-12-25T14:00Z/fw48h"
+    }
+  },
+  "first_target": "2026-12-25T14:00:00+00:00",
+  "history_cutoff": "2026-12-25T12:48:32.109135+00:00",
+  "issue_id": "issue_20261225T134832Z",
+  "issued_at": "2026-12-25T13:48:32.109135+00:00",
+  "models": {
+    "anomaly_persist": "1",
+    "climatology": "1",
+    "neso_cqr": "1",
+    "neso_point": "1"
+  },
+  "n_history_rows": 3966,
+  "protocol_version": "1.0.0",
+  "quality": {
+    "n_duplicates": 0,
+    "n_gaps": 1,
+    "n_implausible": 0,
+    "n_null_actual": 44,
+    "n_raw": 4010
+  },
+  "residual_memory_rows": 6227,
+  "skipped_models": {}
+}
